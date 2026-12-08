@@ -1,1 +1,1 @@
-# Projet---Snowride---Th-orie-des-graphes
+# Projet---Snowride---Theorie-des-graphes
