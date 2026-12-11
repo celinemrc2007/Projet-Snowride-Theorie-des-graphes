@@ -1,0 +1,9 @@
+# fichiers compilés
+out/
+*.class
+
+# historique créé en lançant le programme
+data/**/historique.csv
+
+# réglages personnels d'IntelliJ
+.idea/workspace.xml
