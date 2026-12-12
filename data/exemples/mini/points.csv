@@ -1,0 +1,6 @@
+id;nom;altitude;type
+S;Sommet Aiguille;3200;SOMMET
+G;Gare haute;2700;GARE
+R;Restaurant;2450;INFRASTRUCTURE
+C;Croisement;2150;CROISEMENT
+B;Bas de station;1850;BAS_STATION
