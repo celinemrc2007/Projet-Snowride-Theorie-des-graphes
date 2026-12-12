@@ -1,0 +1,15 @@
+id;nom;altitude;type
+PK;Parking des Chalets;1600;PARKING
+BV;Bas du Village;1650;BAS_STATION
+BH;Hameau des Pins;1550;BAS_STATION
+FO;Clairiere;1900;CROISEMENT
+MC;Gare intermediaire;2000;GARE
+RE;Restaurant Les Marmottes;2150;INFRASTRUCTURE
+SP;Snowpark;2250;INFRASTRUCTURE
+LC;Lac Blanc;2300;CROISEMENT
+PA;Plateau;2450;CROISEMENT
+CO;Col du Loup;2600;GARE
+CR;Crete;2700;CROISEMENT
+TE;Tete de Lion;2800;SOMMET
+AN;Aiguille Noire;2950;SOMMET
+GL;Glacier;3200;SOMMET
